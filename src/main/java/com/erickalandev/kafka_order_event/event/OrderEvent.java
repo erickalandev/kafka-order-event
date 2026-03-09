@@ -14,4 +14,5 @@ public class OrderEvent {
     private String orderId;
     private String product;
     private Double price;
+    private String type;
 }
