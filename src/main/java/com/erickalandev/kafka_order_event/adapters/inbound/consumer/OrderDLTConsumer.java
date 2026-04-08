@@ -1,4 +1,4 @@
-package com.erickalandev.kafka_order_event.consumer;
+package com.erickalandev.kafka_order_event.adapters.inbound.consumer;
 
 import com.erickalandev.kafka_order_event.config.KafkaTopics;
 import com.erickalandev.kafka_order_event.event.OrderEvent;

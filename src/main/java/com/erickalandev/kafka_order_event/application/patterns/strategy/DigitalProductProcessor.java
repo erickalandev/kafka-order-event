@@ -1,8 +1,8 @@
-package com.erickalandev.kafka_order_event.patterns.strategy;
+package com.erickalandev.kafka_order_event.application.patterns.strategy;
 
-import com.erickalandev.kafka_order_event.event.OrderEvent;
-import com.erickalandev.kafka_order_event.idempotency.IdempotencyService;
-import com.erickalandev.kafka_order_event.patterns.template.AbstractOrderProcessor;
+import com.erickalandev.kafka_order_event.domain.model.Order;
+import com.erickalandev.kafka_order_event.application.idempotency.IdempotencyService;
+import com.erickalandev.kafka_order_event.application.patterns.template.AbstractOrderProcessor;
 import org.springframework.stereotype.Component;
 
 /*
@@ -22,7 +22,7 @@ public class DigitalProductProcessor extends AbstractOrderProcessor  { //impleme
     }
 
     @Override
-    public void process(OrderEvent orderEvent) {
+    public void process(Order orderEvent) {
         System.out.println("📦 Processando produto digital");
 
         System.out.println("OrderId: " + orderEvent.getOrderId());

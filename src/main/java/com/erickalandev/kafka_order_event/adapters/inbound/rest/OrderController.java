@@ -1,8 +1,7 @@
-package com.erickalandev.kafka_order_event.controller;
+package com.erickalandev.kafka_order_event.adapters.inbound.rest;
 
 import com.erickalandev.kafka_order_event.event.OrderEvent;
-import com.erickalandev.kafka_order_event.inversiondependy.OrderService;
-import com.erickalandev.kafka_order_event.producer.OrderProduce;
+import com.erickalandev.kafka_order_event.adapters.outbound.producer.OrderProduce;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -11,11 +10,8 @@ public class OrderController {
 
     private final OrderProduce orderProduce;
 
-    private final OrderService orderService;
-
-    public OrderController(OrderProduce orderProduce, OrderService orderService) {
+    public OrderController(OrderProduce orderProduce) {
         this.orderProduce = orderProduce;
-        this.orderService = orderService;
     }
 
     @PostMapping
@@ -26,8 +22,4 @@ public class OrderController {
         return "Order event sent to kafka!";
     }
 
-    @GetMapping
-    public String findAll() {
-        return orderService.findAll();
-    }
 }

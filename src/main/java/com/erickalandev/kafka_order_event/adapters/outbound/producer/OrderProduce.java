@@ -1,4 +1,4 @@
-package com.erickalandev.kafka_order_event.producer;
+package com.erickalandev.kafka_order_event.adapters.outbound.producer;
 
 import com.erickalandev.kafka_order_event.config.KafkaTopics;
 import com.erickalandev.kafka_order_event.event.OrderEvent;

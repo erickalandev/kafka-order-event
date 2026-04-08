@@ -4,6 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+
 /*
  * Classe que será enviada com as informações do evento para o kafka
  */
@@ -13,6 +14,6 @@ import lombok.NoArgsConstructor;
 public class OrderEvent {
     private String orderId;
     private String product;
-    private Double price;
+    private double price;
     private String type;
 }

@@ -1,4 +1,4 @@
-package com.erickalandev.kafka_order_event.idempotency;
+package com.erickalandev.kafka_order_event.application.idempotency;
 
 import jakarta.persistence.*;
 

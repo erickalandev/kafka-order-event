@@ -1,4 +1,4 @@
-package com.erickalandev.kafka_order_event.patterns.strategy;
+package com.erickalandev.kafka_order_event.application.patterns.strategy;
 
 import com.erickalandev.kafka_order_event.event.OrderEvent;
 

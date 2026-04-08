@@ -1,8 +1,6 @@
-package com.erickalandev.kafka_order_event.patterns.factory;
+package com.erickalandev.kafka_order_event.application.patterns.factory;
 
-import com.erickalandev.kafka_order_event.event.OrderEvent;
-import com.erickalandev.kafka_order_event.patterns.strategy.OrderProcessorStrategy;
-import com.erickalandev.kafka_order_event.patterns.template.AbstractOrderProcessor;
+import com.erickalandev.kafka_order_event.application.patterns.template.AbstractOrderProcessor;
 import org.springframework.stereotype.Component;
 
 import java.util.Map;
